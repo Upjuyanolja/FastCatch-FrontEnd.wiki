@@ -5,8 +5,6 @@
     - why❓ 해당 b2b 서비스는 주기적으로 버전이 나오지 않을 거라고 판단. 또한 6명 모두 git flow보다 간편하기에 어려움 없이 사용할 것으로 예상
     - main 브랜치에 vercel로 미리 배포 → 기능 개발이 될 때마다 vercel이 빌드 및 배포 자동으로 진행 → 자동으로 배포된 기능을 PM팀,UX/UI  팀이 테스트
     
-    ![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/3ef8dbd9-414c-4cf5-813d-32ecb943cc67/47b07ea1-f415-4401-be29-834b9b7acc1b/Untitled.png)
-    
     - 어떻게 분기를 할까?
         - main에서 feature/기능이름  브랜치를 분기한다 ( **반드시 main에서 분기한다** )
         - 이때 main은 항상 최신 상태로 만들어준다
